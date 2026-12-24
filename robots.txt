@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rode-dynamics.github.io/sitemap.xml
